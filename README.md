@@ -16,7 +16,7 @@
 Codeberg: [@TxJson](https://codeberg.org/TxJson)
 
 #### Contact Details 📫
-Reach me at **hello@nylahklasson.dev**
-or my website at https://nylahklasson.dev/
+Reach me at **hello@nylah.dev**
+or my website at https://nylah.dev/
 
 ![](https://komarev.com/ghpvc/?username=TxJson&color=ff69b4)
