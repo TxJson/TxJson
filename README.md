@@ -20,4 +20,10 @@ Reach me at **hello@nylah.dev**
 or my website at https://nylah.dev/
 
 ![](https://komarev.com/ghpvc/?username=TxJson&color=ff69b4) 
-![snake](https://raw.githubusercontent.com/txjson/txjson/output/snake.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)"  srcset=".../output/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset=".../output/snake-light.svg">
+  <img src=".../output/snake-dark.svg" alt="contribution snake">
+</picture>
+
+
