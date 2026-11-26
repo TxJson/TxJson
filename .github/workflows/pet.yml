@@ -1,7 +1,7 @@
 name: My YourTomo cat
 on:
   schedule:
-    - cron: '0 6 * * *'   # every 24h @ 06:00
+    - cron: '23 */6 * * *'   # every 6h - pick your own minute
   workflow_dispatch:
 
 permissions:
@@ -14,5 +14,5 @@ jobs:
       - uses: actions/checkout@v4
       - uses: prsdx/github-pet@v1
         with:
-          username: your-username        # change me
-          timezone-offset-minutes: "330" # your UTC offset in minutes
+          username: txjson        # change me
+          timezone-offset-minutes: "60" # your UTC offset in minutes
