@@ -19,4 +19,4 @@ Codeberg: [@TxJson](https://codeberg.org/TxJson)
 Reach me at **hello@nylah.dev**
 or my website at https://nylah.dev/
 
-![](https://komarev.com/ghpvc/?username=TxJson&color=ff69b4)
+![](https://komarev.com/ghpvc/?username=TxJson&color=ff69b4) ![Daily Badge](https://badge.ava.kim/badge.svg?tz=Europe%2FStockholm&pack=wholesome&style=for-the-badge&color=ff4d97)
