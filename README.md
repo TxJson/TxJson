@@ -19,4 +19,9 @@ Codeberg: [@TxJson](https://codeberg.org/TxJson)
 Reach me at **hello@nylah.dev**
 or my website at https://nylah.dev/
 
-![](https://komarev.com/ghpvc/?username=TxJson&color=ff69b4) ![Daily Badge](https://badge.ava.kim/badge.svg?tz=Europe%2FStockholm&pack=wholesome&style=for-the-badge&color=ff4d97)
+![](https://komarev.com/ghpvc/?username=TxJson&color=ff69b4) 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/txjson/txjson/main/dist/pet.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/txjson/txjson/main/dist/pet-light.svg">
+  <img alt="my github pet" src="https://raw.githubusercontent.com/txjson/txjson/main/dist/pet.svg" width="100%">
+</picture>
