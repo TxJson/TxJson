@@ -2,9 +2,10 @@
 <h3 align="center">A passionate Software Engineer from Sweden</h3>
 
 #### What am I up to? 🐨
-* Senior Developer @ [ILG/GFS](https://www.international-logistics-group.com/uk-en/) [Aug 2025 - Present]
+Nothing at the moment, feel free to reach out!
 
 #### What have I been up too? :octocat:
+* Senior Developer @ [ILG/GFS](https://www.international-logistics-group.com/uk-en/) [Aug 2025 - Dec 2026]
 * Software Engineer @ [Dotdigital](https://dotdigital.com/) [Sep 2024 - July 2025]
 * Software Developer @ [Fresh Relevance](https://www.freshrelevance.com/) [Sept 2022 - Aug 2024]
 * B. Sc Software Engineering (Hons) Student @ [The University of Portsmouth](https://www.port.ac.uk/) [Sept 2019 - July 2023] - First Class Degree 🎓
